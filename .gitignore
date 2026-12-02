@@ -1,0 +1,10 @@
+# Fichiers temporaires et verrous KiCad
+*.lck
+*.bak
+*-backups/
+_autosave-*
+*.kicad_prl
+fp-info-cache
+
+# Dossiers de sortie (optionnel, selon si vous voulez versionner vos Gerbers)
+# gerbers/
